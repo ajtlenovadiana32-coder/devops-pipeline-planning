@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: Inter, Arial, sans-serif; }
+body { margin: 0; min-height: 100vh; color: #f4f5fb; background: #10121b; }
+.header { height: 76px; padding: 0 7vw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #292c3a; }
+.logo { color: #fff; font-size: 21px; font-weight: 800; text-decoration: none; letter-spacing: -.8px; }
+.logo span, h1 span { color: #9c8cff; }
+.status { color: #b7bbca; font-size: 12px; }
+.status i { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #71d7a3; }
+.hero { max-width: 1100px; margin: 0 auto; padding: 100px 28px 70px; }
+.eyebrow { color: #a99cff; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+h1 { margin: 22px 0; font-size: clamp(52px, 8vw, 92px); line-height: .98; letter-spacing: -5px; }
+.intro { max-width: 590px; color: #aeb2c2; font-size: 17px; line-height: 1.7; }
+.pipeline { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 65px; padding: 22px; border: 1px solid #303346; border-radius: 18px; background: #171a27; }
+.step { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.step b { color: #9c8cff; font-size: 11px; }
+.step strong { font-size: 15px; }
+.step small { color: #9298aa; font-size: 11px; }
+.arrow { color: #626981; }
+.note { display: flex; gap: 16px; align-items: flex-start; margin-top: 25px; padding: 20px 22px; border: 1px solid #34334e; border-radius: 14px; background: #1a1a2a; }
+.note > span { color: #8ce0b2; font-size: 22px; }
+.note p { margin: 0; color: #aeb2c2; font-size: 13px; line-height: 1.7; }
+.note strong { color: #fff; }
+footer { padding: 24px 7vw; border-top: 1px solid #292c3a; color: #777e92; font-size: 12px; text-align: center; }
+@media (max-width: 760px) {
+  .hero { padding-top: 65px; }
+  h1 { letter-spacing: -3px; }
+  .pipeline { align-items: stretch; flex-direction: column; gap: 15px; }
+  .step { display: grid; grid-template-columns: 34px 1fr; gap: 3px 10px; }
+  .step b { grid-row: span 2; }
+  .arrow { transform: rotate(90deg); align-self: flex-start; margin-left: 8px; }
+}

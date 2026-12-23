@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебный проект по планированию DevOps pipeline">
+  <title>DevOps Pipeline — учебный проект</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">DevOps<span>.</span></a>
+    <span class="status"><i></i> Учебный проект</span>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="eyebrow">ПРАКТИЧЕСКАЯ РАБОТА · 3.1.76</div>
+    <h1>От commit<br>до <span>deploy.</span></h1>
+    <p class="intro">Планируем последовательность автоматизации веб-проекта: от сохранения изменений до проверки опубликованного сайта.</p>
+
+    <section class="pipeline" aria-label="Этапы pipeline">
+      <div class="step"><b>01</b><strong>Commit</strong><small>Сохранение кода</small></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>02</b><strong>Install</strong><small>Зависимости</small></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>03</b><strong>Test</strong><small>Проверки</small></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>04</b><strong>Build</strong><small>Сборка</small></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>05</b><strong>Deploy</strong><small>Публикация</small></div>
+    </section>
+
+    <div class="note"><span>✓</span><p><strong>Правило pipeline</strong><br>Следующий этап запускается только после успешного завершения предыдущего. При ошибке процесс останавливается.</p></div>
+  </main>
+
+  <footer>Учебный проект · Автоматизировать DevOps</footer>
+  <script src="script.js"></script>
+</body>
+</html>
